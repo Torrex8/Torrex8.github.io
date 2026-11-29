@@ -33,3 +33,13 @@ nav{
         color: white;
     }
 }
+header p:first-of-type{
+    text-align: center;
+    font-size: 30px;
+}
+a{
+    font-size: 30px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+}
