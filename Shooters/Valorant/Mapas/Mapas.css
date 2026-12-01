@@ -51,3 +51,7 @@ ul li a{
 p{
     font-size: 20px;
 }
+article li{
+    font-size: 20px;
+    font-weight: bold;
+}
