@@ -1,0 +1,43 @@
+nav{
+    font-size: 30px;
+    margin: 0;
+    ol{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    }
+    li{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 5px 0px;
+    width: 16.66%;
+    }
+    a{
+        text-decoration: none;
+        color: white;
+    }
+}
+h1{
+    font-size: 70px;
+    text-align: center;
+}
+body{
+    text-align: center;
+    background-color: #EBE7E2;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+article{
+    border: 2px solid black;
+    display: inline-block;
+    margin: 10px;
+}
+img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
