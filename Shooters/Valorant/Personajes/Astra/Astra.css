@@ -9,6 +9,7 @@ body{
 }
 main{
     color: white;
+    text-align: center;
 }
 section{
     border: 1px solid white;
@@ -20,6 +21,7 @@ section img{
     width: 15%;
 }
 section p{
+    vertical-align: top;
     text-align: center;
     font-size: 20px;
     box-sizing: border-box;
@@ -43,9 +45,6 @@ h2{
 .agente{
     text-align: center;
     font-size: 30px;
-}
-.rol{
-    text-align: center;
 }
 nav:nth-of-type(1){
     font-size: 30px;
