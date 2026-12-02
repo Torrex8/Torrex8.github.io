@@ -1,235 +1,642 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <url>
-       <loc>https://torrex8.github.io/</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>1.0000</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Contacto.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Enlaces.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Index.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Index.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/index.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Fortnite/Fortnite.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Counter-Strike/Counter-Strike.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Valorant/Valorant.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/ApexLegends/ApexLegends.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/CallOfDuty/CallOfDuty.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Overwatch/Overwatch.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/RainbowSixSiege/RainbowSixSiege.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Battlefield/Battlefield.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Shooters/Battlefront/Battlefront.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/AlanWake/AlanWake.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Batman/Batman.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/BlackMythWukong.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Cyberpunk2077/Cyberpunk2077.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/DarkSouls/DarkSouls.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/DaysGone/DaysGone.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/DeadSpace/DeadSpace.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/DeathStranding/DeathStranding.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/DetroitBecomeHuman/DetroitBecomeHuman.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/EldenRing/EldenRing.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Fallout/Fallout.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Farcry/Farcry.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/GhostOfTsushima/GhostOfTsushima.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/GodOfWar/GodOfWar.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/GtaV/GtaV.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/HollowKnight/HollowKnight.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Horizon/Horizon.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/ResidentEvil/ResidentEvil.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Sekiro/Sekiro.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Spiderman/Spiderman.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/TheLastOfUs/TheLastOfUs.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/TheWitcher/TheWitcher.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Uncharted/Uncharted.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Wolverine/Wolverine.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.6400</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/GhostOfTsushima/GhostOfYotei/GhostOfYotei.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/HollowKnight/HollowKnightSilksong/HollowKnightSilksong.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Horizon/HorizonForbiddenWest/HorizonForbiddenWest.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Horizon/HorizonZeroDawn/HorizonZeroDawn.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Spiderman/MarvelSpidermanRemastered/MarvelSpidermanRemastered.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Spiderman/MarvelSpidermanMilesMorales/MarvelSpidermanMilesMorales.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
-  <url>
-       <loc>https://torrex8.github.io/Modohistoria/Spiderman/MarvelSpiderman2/MarvelSpiderman2.html</loc>
-       <lastmod>2026-10-08T11:20:03+00:00</lastmod>
-       <priority>0.5120</priority>
-  </url>
+<url>
+<loc>https://torrex8.github.io/</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>1.0000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/index.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Contacto.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Enlaces.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Index.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Index.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/Deportes.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/ApexLegends/ApexLegends.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Battlefield/Battlefield.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Battlefront/Battlefront.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/CallOfDuty/CallOfDuty.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Counter-Strike/Counter-Strike.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Fortnite/Fortnite.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Overwatch/Overwatch.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/RainbowSixSiege/RainbowSixSiege.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Valorant.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/AlanWake/AlanWake.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Batman/Batman.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/BlackMythWukong.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Cyberpunk2077/Cyberpunk2077.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DarkSouls/DarkSouls.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DaysGone/DaysGone.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DeadSpace/DeadSpace.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DeathStranding/DeathStranding.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DetroitBecomeHuman/DetroitBecomeHuman.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/EldenRing/EldenRing.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Fallout/Fallout.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Farcry/Farcry.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/GhostOfTsushima/GhostOfTsushima.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/GodOfWar/GodOfWar.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/GtaV/GtaV.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/HollowKnight/HollowKnight.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Horizon/Horizon.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/RedDeadRedemption/RedDeadRedemption.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/ResidentEvil/ResidentEvil.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Sekiro/Sekiro.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Spiderman/Spiderman.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/TheLastOfUs/TheLastOfUs.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/TheWitcher/TheWitcher.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Uncharted/Uncharted.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Wolverine/Wolverine.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/FIFA/FIFA.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/NBA/NBA.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/RocketLeague.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.8000</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Battlefront/Bandos/Bandos.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Counter-Strike/Premier/Premier.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Counter-Strike/EquiposCompetitivos/EquiposCompetitivos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Fortnite/Temporadas/Temporadas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Fortnite/ModosDeJuego/ModosDeJuego.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Fortnite/Armas/Armas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Fortnite/Competiciones/Competiciones.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/RainbowSixSiege/Mapas/Mapas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/RainbowSixSiege/Personajes/Index.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Mapas/Mapas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Personajes.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Armas/Armas.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/EquiposCompetitivos/EquiposCompetitivos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/AlanWake/Amuletos/Amuletos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/AlanWake/Coleccionables/Coleccionables.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/AlanWake/Armas/Armas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Batman/BatmanArkhamKnight/BatmanArkhamKnight.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Batman/BatmanLego/BatmanLego.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/Coleccionables/Coleccionables.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/Jefes/Jefes.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/Capítulos/Capítulos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/Armas/Armas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/BlackMythWukong/Trofeos/Trofeos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DarkSouls/Armas/Armas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DarkSouls/Coleccionables/Coleccionables.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DarkSouls/Jefes/Jefes.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DaysGone/Coleccionables/Coleccionables.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DaysGone/Enemigos/Enemigos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DaysGone/Habilidades/Habilidades.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DeadSpace/Coleccionables/Coleccionables.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DeadSpace/Enemigos/Enemigos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/DeadSpace/Habilidades/Habilidades.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/GhostOfTsushima/GhostOfYotei/GhostOfYotei.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/HollowKnight/HollowKnightSilksong/HollowKnightSilksong.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Horizon/HorizonForbiddenWest/HorizonForbiddenWest.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Horizon/HorizonZeroDawn/HorizonZeroDawn.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Spiderman/MarvelSpidermanRemastered/MarvelSpidermanRemastered.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Spiderman/MarvelSpidermanMilesMorales/MarvelSpidermanMilesMorales.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/Spiderman/MarvelSpiderman2/MarvelSpiderman2.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/TheLastOfUs/TheLastOfUsParte1/TheLastOfUs.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Modohistoria/TheLastOfUs/TheLastOfUsParte2/TheLastOfUs.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/FIFA/Competitivo/Competitivo.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/FIFA/Equipos/Equipos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/FIFA/ModosDeJuego/ModosDeJuego.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/Coches/Coches.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/Competitivo/Competitivo.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/Drops/Drops.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/Mapas/Mapas.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/Rangos/Rangos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/TopGlobal/TopGlobal.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Deportes/RocketLeague/Torneos/Torneos.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.6400</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/RainbowSixSiege/Personajes/Atacantes/Atacantes.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/RainbowSixSiege/Personajes/Defensores/Defensores_RainbowSixSiege.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/RainbowSixSiege/Personajes/Elites/Elites.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Astra/Astra.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Breach/Breach.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Brimstone/Brimstone.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Chamber/Chamber.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Clove/Clove.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Cypher/Cypher.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Deadlock/Deadlock.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Fade/Fade.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Gekko/Gekko.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Harbor/Harbor.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Hush/Hush.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Iso/Iso.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Jett/Jett.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Kayo/Kayo.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Killjoy/Killjoy.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Miks/Miks.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Neon/Neon.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Omen/Omen.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Phoenix/Phoenix.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Raze/Raze.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Reyna/Reyna.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Sage/Sage.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Skye/Skye.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Sova/Sova.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Tejo/Tejo.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Veto/Veto.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Viper/Viper.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Vyse/Vyse.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Waylay/Waylay.html</loc>
+<lastmod>2026-12-02T11:54:56+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
+<url>
+<loc>https://torrex8.github.io/Shooters/Valorant/Personajes/Yoru/Yoru.html</loc>
+<lastmod>2026-12-02T11:54:55+00:00</lastmod>
+<priority>0.5120</priority>
+</url>
 </urlset>
